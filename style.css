@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap');
+*{box-sizing:border-box}body{margin:0;font-family:'Hind Siliguri',sans-serif;background:#f3fbf4;color:#17301f;font-size:17px;line-height:1.75}
+header{background:linear-gradient(135deg,#eaffef,#d9f7e3);padding:34px 16px 20px;text-align:center}
+.logo{font-family:Poppins,'Baloo Da 2','Hind Siliguri',sans-serif;font-size:44px;font-weight:800;background:linear-gradient(90deg,#063d1e,#0a9d44,#f59e0b,#ea580c);-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none}
+.tag{color:#2c5b3a;margin:4px 0 16px}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+nav a{background:#0a9d44;color:#fff;text-decoration:none;font-weight:700;padding:8px 20px;border-radius:999px;font-family:Poppins,'Baloo Da 2',sans-serif;box-shadow:0 2px 8px rgba(10,157,68,.35)}
+nav a:hover{background:#078a3d}
+.hero{max-width:900px;margin:28px auto 6px;padding:0 16px;text-align:center}
+.hero h1{font-family:'Baloo Da 2',sans-serif;font-size:34px;color:#063d1e;margin:0}
+.hero p{color:#2c5b3a}
+.grid{max-width:1000px;margin:22px auto;padding:0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 4px 18px rgba(6,61,30,.08)}
+.badge{display:inline-block;background:#eaffef;color:#078a3d;font-weight:700;border-radius:999px;padding:2px 14px;font-size:14px}
+.card h2{font-family:'Baloo Da 2',sans-serif;font-size:23px;line-height:1.4;margin:12px 0 8px}
+.card h2 a{color:#063d1e;text-decoration:none}
+.btn{display:inline-block;background:#0a9d44;color:#fff!important;text-decoration:none;font-weight:700;padding:8px 20px;border-radius:999px;margin-top:10px}
+article{max-width:820px;margin:26px auto;background:#fff;border-radius:16px;padding:34px 30px;box-shadow:0 4px 18px rgba(6,61,30,.08)}
+article h1{font-family:'Baloo Da 2',sans-serif;color:#063d1e;line-height:1.4}
+article h2{font-family:'Baloo Da 2',sans-serif;color:#078a3d}
+footer{background:#063d1e;color:#d9f7e3;text-align:center;padding:30px 16px;margin-top:36px}
+footer a{color:#fff}
+@media(max-width:640px){.logo{font-size:34px}article{padding:24px 18px;margin:16px}}
